@@ -30,11 +30,11 @@ ANSWER: {user's answer, verbatim}
 ```
 
 ## Rules
-- One question at a time — never ask all questions at once.
+- One question at a time — ask only the first unresolved gap. Do not read or mention remaining gaps until the current one is answered.
 - Never interpret or assume the answer — record it verbatim.
 - If the user's answer introduces a new unclear point, report it as a new gap:
   ```
   NEW_GAP: {newly surfaced unclear point}
   ```
-  The caller should classify this new gap before continuing.
+  Return immediately when a NEW_GAP is found. The caller re-classifies the new gap and re-enters this skill with the updated list.
 - After all gaps are answered, return all GAP/ANSWER pairs together.
