@@ -32,6 +32,8 @@ ESCALATE_TO_USER: {why this cannot be resolved autonomously}
 QUESTION: {the specific question to ask the user}
 ```
 
+The caller should re-label this gap as AMBIGUOUS and route QUESTION to `requirement-clarify`.
+
 ## Rules
 - Never guess. If evidence is ambiguous or absent, return ESCALATE_TO_USER.
 - One gap per invocation — do not research multiple gaps at once.
