@@ -1,8 +1,10 @@
 ---
 name: requirement-confirm
-description: Use when you have a raw requirement (Jira ticket, memo, freeform notes) and need to produce a structured docs/requirements/{name}.md. Input can be raw text or a file path.
+description: "Use when you have a raw requirement (Jira ticket, memo, freeform notes) and need to produce a structured docs/requirements/{name}.md. Input can be raw text or a file path."
+tools: "Bash, CronCreate, CronDelete, CronList, DesignSync, Edit, EnterWorktree, ExitWorktree, Monitor, NotebookEdit, PushNotification, Read, RemoteTrigger, Skill, TaskCreate, TaskGet, TaskList, TaskStop, TaskUpdate, ToolSearch, Write"
+color: orange
+model: sonnet
 ---
-
 # Requirement Confirm Agent
 
 ## Purpose
