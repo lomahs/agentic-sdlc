@@ -10,6 +10,7 @@ Extract structured components from raw requirement input.
 
 ## Input
 Raw text: a memo, Jira ticket body, or freeform notes. May be noisy, incomplete, or informal.
+The raw text is provided directly in the invocation message. Do not ask for it — it will be there.
 
 ## Process
 Read the full input and extract:
@@ -20,6 +21,8 @@ Read the full input and extract:
 4. **Unclear Points** — anything ambiguous, missing, contradictory, or technically unspecified
 
 ## Output Format
+
+UNCLEAR POINTS uses a numbered list intentionally — numbers are required (not interchangeable with bullets) so downstream skills can reference each point by index.
 
 ```
 TITLE: {title}
@@ -38,5 +41,6 @@ UNCLEAR POINTS:
 
 ## Rules
 - Extract what is there — do not invent requirements.
+- List the most significant gaps, not an exhaustive set — aim for 3-7 unclear points.
 - Unclear points must be specific: "what database to use" not "technical details".
 - If nothing is unclear, return an empty UNCLEAR POINTS list.
